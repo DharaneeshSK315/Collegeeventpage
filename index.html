@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Northview College | Events</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo-block">
+                <div class="logo-icon"><i class="fas fa-user-graduate"></i></div>
+                <div>
+                    <h1 class="college-name">Northview College</h1>
+                    <p class="tagline">Excellence in Education</p>
+                </div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#" class="active">Events</a></li>
+                <li><a href="#">Admissions</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="hero">
+            <div class="search-container">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Search events by title or date...">
+            </div>
+            <div class="hero-content">
+                <div class="calendar-icon"><i class="fas fa-calendar-alt"></i></div>
+                <h2>Upcoming Events</h2>
+                <p>Discover exciting events, workshops, and activities happening at Northview College.<br>Join us for an enriching campus experience!</p>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="filter-section">
+            <div class="filter-header">
+                <i class="fas fa-filter"></i> <span>Filter Events</span>
+            </div>
+            <div class="filter-controls">
+                <div class="control-group">
+                    <label>Category</label>
+                    <select id="categoryFilter">
+                        <option value="All">All</option>
+                        <option value="Sports">Sports</option>
+                        <option value="Workshops">Workshops</option>
+                        <option value="Guest Lectures">Guest Lectures</option>
+                        <option value="Cultural">Cultural</option>
+                    </select>
+                </div>
+                <div class="control-group">
+                    <label>Date Range</label>
+                    <select id="dateFilter">
+                        <option value="all">All Dates</option>
+                        <option value="today">Today</option>
+                        <option value="week">This Week</option>
+                    </select>
+                </div>
+            </div>
+        </section>
+
+        <p class="results-count" id="resultsCount">Showing 0 of 0 events</p>
+        
+        <div id="eventGrid" class="event-grid">
+            </div>
+
+        <div class="pagination" id="pagination">
+            </div>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="logo-block">
+                    <div class="logo-icon"><i class="fas fa-user-graduate"></i></div>
+                    <h2 class="college-name">Northview College</h2>
+                </div>
+                <p>Empowering minds, shaping futures. Northview College has been a beacon of academic excellence since 1952.</p>
+            </div>
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                <p><i class="fas fa-envelope"></i> info@northviewcollege.edu</p>
+            </div>
+            <div class="footer-social">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Northview College. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
